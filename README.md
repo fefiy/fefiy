@@ -50,7 +50,14 @@
 
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fefiy&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fefiy&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Fewzya's GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fefiy&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fefiy&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
 </div>
 
 
