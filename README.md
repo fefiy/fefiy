@@ -57,7 +57,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fefiy&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=fefiy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 
